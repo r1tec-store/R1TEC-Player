@@ -47,6 +47,9 @@ Package: `com.r1tec.player` · Android 5.0 or newer · one APK for TV and phone.
 - **Phone**: open the download link, then open the APK. Allow *Install unknown apps* for your browser if Android asks.
 - **Android TV**: install with *Downloader* (enter the link above) or copy the APK with a USB stick and open it with a file manager.
 
+### Activation
+The app works on activated devices only. On first start it shows the device MAC: send it to your provider. Once the device is activated, press **Check again**. The status is in *Settings → About*.
+
 ### Note
 R1TEC Player does not include any channels, movies or series. You use it with a playlist you are entitled to use.
 
@@ -83,6 +86,9 @@ https://github.com/r1tec-store/R1TEC-Player/releases/latest/download/R1TEC-Playe
 ### التثبيت
 - **الهاتف**: افتح رابط التحميل ثم افتح ملف APK. اسمح بـ *تثبيت التطبيقات غير المعروفة* إذا طلب أندرويد ذلك.
 - **أندرويد TV**: ثبّته عبر تطبيق *Downloader* (أدخل الرابط أعلاه) أو انسخ الملف بفلاشة USB وافتحه بمدير الملفات.
+
+### التفعيل
+يعمل التطبيق على الأجهزة المفعلة فقط. عند أول تشغيل يظهر عنوان MAC الخاص بالجهاز: أرسله إلى مزودك. بعد التفعيل اضغط **تحقق مرة أخرى**. حالة التفعيل في *الإعدادات ← حول*.
 
 ### ملاحظة
 لا يحتوي R1TEC Player على أي قنوات أو أفلام أو مسلسلات. يُستخدم مع قائمة يحق لك استخدامها.
