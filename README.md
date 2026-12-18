@@ -10,7 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/r1tec-store/R1TEC-Player/releases/latest/download/R1TEC-Player.apk"><b>⬇ Download APK / تحميل التطبيق</b></a>
+  <a href="https://github.com/r1tec-store/R1TEC-Player/releases/latest/download/R1TEC-Player.apk"><b>⬇ Android APK</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/r1tec-store/R1TEC-Player/releases/latest/download/R1TEC-Player-Windows-Setup.exe"><b>⬇ Windows (PC)</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/r1tec-store/R1TEC-Player/releases/latest">Release notes / الجديد</a>
 </p>
@@ -30,6 +32,12 @@ Permanent link (always the newest version):
 https://github.com/r1tec-store/R1TEC-Player/releases/latest/download/R1TEC-Player.apk
 ```
 
+Windows PC (Windows 10 / 11, 64-bit):
+
+```
+https://github.com/r1tec-store/R1TEC-Player/releases/latest/download/R1TEC-Player-Windows-Setup.exe
+```
+
 Package: `com.r1tec.player` · Android 5.0 or newer · one APK for TV and phone.
 
 ### Features
@@ -45,6 +53,7 @@ Package: `com.r1tec.player` · Android 5.0 or newer · one APK for TV and phone.
 
 ### Install
 - **Phone**: open the download link, then open the APK. Allow *Install unknown apps* for your browser if Android asks.
+- **Windows PC**: run *R1TEC-Player-Windows-Setup.exe* (no admin rights needed). Keys: arrows to move, Enter to open, Esc to go back, F11 full screen. In the player: ◀ ▶ channel, ▼ channel list, F favourite.
 - **Android TV**: install with *Downloader* (enter the link above) or copy the APK with a USB stick and open it with a file manager.
 
 ### Activation
@@ -68,6 +77,12 @@ R1TEC Player does not include any channels, movies or series. You use it with a 
 https://github.com/r1tec-store/R1TEC-Player/releases/latest/download/R1TEC-Player.apk
 ```
 
+نسخة الحاسوب ويندوز (Windows 10 / 11، 64 بت):
+
+```
+https://github.com/r1tec-store/R1TEC-Player/releases/latest/download/R1TEC-Player-Windows-Setup.exe
+```
+
 <div dir="rtl">
 
 اسم الحزمة: `com.r1tec.player` · أندرويد 5.0 أو أحدث · نفس الملف للتلفاز والهاتف.
@@ -85,6 +100,7 @@ https://github.com/r1tec-store/R1TEC-Player/releases/latest/download/R1TEC-Playe
 
 ### التثبيت
 - **الهاتف**: افتح رابط التحميل ثم افتح ملف APK. اسمح بـ *تثبيت التطبيقات غير المعروفة* إذا طلب أندرويد ذلك.
+- **حاسوب ويندوز**: شغّل *R1TEC-Player-Windows-Setup.exe* (لا يحتاج صلاحيات المسؤول). الأسهم للتنقل، Enter للفتح، Esc للرجوع، F11 ملء الشاشة. في المشغّل: ◀ ▶ القناة، ▼ قائمة القنوات، F المفضلة.
 - **أندرويد TV**: ثبّته عبر تطبيق *Downloader* (أدخل الرابط أعلاه) أو انسخ الملف بفلاشة USB وافتحه بمدير الملفات.
 
 ### التفعيل
